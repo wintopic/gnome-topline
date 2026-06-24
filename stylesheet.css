@@ -1,0 +1,81 @@
+.panel-button.topline-button {
+  -natural-hpadding: 0px;
+  -minimum-hpadding: 0px;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.topline-box {
+  spacing: 4px;
+  min-height: 32px;
+  max-height: 32px;
+}
+
+.topline-single {
+  spacing: 5px;
+}
+
+.topline-multi {
+  spacing: 3px;
+}
+
+.topline-module {
+  spacing: 2px;
+  min-height: 28px;
+  max-height: 28px;
+}
+
+.topline-icon {
+  icon-size: 14px;
+  min-width: 14px;
+  max-width: 14px;
+}
+
+.topline-label {
+  color: #eeeeec;
+  font-family: "DejaVu Sans Mono", monospace;
+  font-size: 11px;
+  min-height: 16px;
+  max-height: 16px;
+  padding: 0;
+  margin: 0;
+}
+
+.topline-network {
+  spacing: 0;
+}
+
+.topline-network-row {
+  spacing: 1px;
+  min-height: 14px;
+  max-height: 14px;
+}
+
+.topline-network-arrow {
+  color: #eeeeec;
+  font-family: "DejaVu Sans Mono", monospace;
+  font-size: 10px;
+  font-weight: 800;
+  min-width: 10px;
+  max-width: 10px;
+}
+
+.topline-network-number {
+  min-width: 36px;
+  max-width: 36px;
+  text-align: right;
+}
+
+.topline-network-unit {
+  min-width: 24px;
+  max-width: 24px;
+  text-align: left;
+}
+
+.topline-menu-title {
+  font-weight: 700;
+}
+
+.topline-menu-muted {
+  color: #a9a9a9;
+}

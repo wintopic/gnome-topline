@@ -1,0 +1,11 @@
+{
+  "uuid": "topline@wintopic.github.com",
+  "name": "Topline",
+  "description": "A compact, modular system status line for the GNOME top bar.",
+  "url": "https://github.com/wintopic/gnome-topline",
+  "shell-version": [
+    "50"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.topline",
+  "version": 1
+}

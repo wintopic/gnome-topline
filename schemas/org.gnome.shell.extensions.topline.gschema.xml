@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.topline" path="/org/gnome/shell/extensions/topline/">
+    <key name="layout-mode" type="s">
+      <default>'single'</default>
+      <summary>Top bar layout mode</summary>
+      <description>single uses one shared panel actor, multi uses compact module chips.</description>
+    </key>
+    <key name="auto-panel-width" type="b">
+      <default>true</default>
+      <summary>Automatically size the single panel</summary>
+      <description>Whether the single layout width follows enabled modules and icon visibility.</description>
+    </key>
+    <key name="panel-width" type="i">
+      <default>420</default>
+      <summary>Manual single layout width</summary>
+      <description>Fixed width used by the single top bar layout when automatic sizing is disabled.</description>
+    </key>
+    <key name="refresh-interval" type="i">
+      <default>1</default>
+      <summary>Refresh interval in seconds</summary>
+      <description>How often monitor modules refresh.</description>
+    </key>
+    <key name="show-icons" type="b">
+      <default>true</default>
+      <summary>Show module icons</summary>
+      <description>Whether module icons are visible in the top bar.</description>
+    </key>
+    <key name="font-weight" type="i">
+      <default>650</default>
+      <summary>Panel font weight</summary>
+      <description>CSS font weight for top bar module labels.</description>
+    </key>
+    <key name="enabled-modules" type="as">
+      <default>['network', 'cpu', 'memory', 'disk', 'time']</default>
+      <summary>Enabled built-in modules</summary>
+      <description>Built-in module IDs enabled in the top bar.</description>
+    </key>
+    <key name="module-order" type="as">
+      <default>['network', 'cpu', 'memory', 'disk', 'temperature', 'battery', 'volume', 'brightness', 'time', 'weather', 'wifi', 'bluetooth', 'night-light']</default>
+      <summary>Built-in module order</summary>
+      <description>Display and settings order for built-in modules.</description>
+    </key>
+    <key name="enabled-plugins" type="as">
+      <default>[]</default>
+      <summary>Enabled external plugins</summary>
+      <description>Trusted external plugin IDs enabled in the top bar.</description>
+    </key>
+    <key name="trusted-plugins" type="as">
+      <default>[]</default>
+      <summary>Trusted external plugins</summary>
+      <description>External plugin IDs trusted by the user.</description>
+    </key>
+    <key name="market-url" type="s">
+      <default>'https://raw.githubusercontent.com/wintopic/topline-market/main/marketplace.json'</default>
+      <summary>Plugin market URL</summary>
+      <description>GitHub raw marketplace manifest URL.</description>
+    </key>
+  </schema>
+</schemalist>
